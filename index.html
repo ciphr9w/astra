@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Интерактивный учебный атлас четырёх планет земной группы: Меркурия, Венеры, Земли и Марса.">
+  <meta name="theme-color" content="#080b16">
+  <title>Планеты земной группы — интерактивный атлас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="На главную">
+      <span class="brand-mark">✦</span>
+      <span>КОСМОС / <b>АТЛАС</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">Классификация</a>
+      <a href="#planets">Четыре мира</a>
+      <a href="#compare">Сравнение</a>
+      <a href="#structure">Строение</a>
+      <a href="#quiz">Тест</a>
+    </nav>
+    <a class="top-cta" href="#quiz">Проверить себя <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> АСТРОНОМИЯ · 11 КЛАСС · УЧЕБНЫЙ ПРОЕКТ</p>
+        <h1>Четыре мира.<br><em>Одна звёздная</em><br>система.</h1>
+        <p class="hero-lead">Путешествие по ближайшим к Солнцу каменистым планетам — от кратерного Меркурия до загадочного Марса.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#planets">Начать исследование <span>→</span></a>
+          <a class="text-link" href="#about">Что такое земная группа? <span>↓</span></a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>4</strong><span>планеты</span></div>
+          <div><strong>≈ 4,5</strong><span>млрд лет истории</span></div>
+          <div><strong>1</strong><span>известный мир с жизнью</span></div>
+        </div>
+      </div>
+      <div class="solar-stage reveal" aria-label="Анимированная схема внутренних планет">
+        <div class="stage-label stage-label-top">ВНУТРЕННЯЯ ЧАСТЬ СОЛНЕЧНОЙ СИСТЕМЫ</div>
+        <div class="sun-glow"></div>
+        <div class="sun-core"><span>☼</span></div>
+        <div class="orbit orbit-1" aria-hidden="true"></div>
+        <div class="orbit orbit-2" aria-hidden="true"></div>
+        <div class="orbit orbit-3" aria-hidden="true"></div>
+        <div class="orbit orbit-4" aria-hidden="true"></div>
+        <button class="orbit-planet mercury-dot" data-select="mercury" aria-label="Выбрать Меркурий" title="Меркурий"></button>
+        <button class="orbit-planet venus-dot" data-select="venus" aria-label="Выбрать Венеру" title="Венера"></button>
+        <button class="orbit-planet earth-dot" data-select="earth" aria-label="Выбрать Землю" title="Земля"></button>
+        <button class="orbit-planet mars-dot" data-select="mars" aria-label="Выбрать Марс" title="Марс"></button>
+        <div class="stage-caption">Нажми на планету, чтобы перейти к её описанию</div>
+        <div class="stage-selected" id="stageSelected"><span class="selected-kicker">ВЫБРАННЫЙ ОБЪЕКТ</span><strong id="selectedName">Меркурий</strong><span id="selectedFact">Ближе всех к Солнцу · самый маленький</span></div>
+        <div class="not-to-scale">Схема условная · расстояния и размеры не в масштабе</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Ключевые характеристики">
+      <div class="ticker-track"><span>МЕРКУРИЙ · КРАТЕРЫ</span><i>✦</i><span>ВЕНЕРА · ПАРНИКОВЫЙ ЭФФЕКТ</span><i>✦</i><span>ЗЕМЛЯ · ЖИДКАЯ ВОДА</span><i>✦</i><span>МАРС · ДРЕВНИЕ РУСЛА</span><i>✦</i><span>МЕРКУРИЙ · КРАТЕРЫ</span><i>✦</i><span>ВЕНЕРА · ПАРНИКОВЫЙ ЭФФЕКТ</span><i>✦</i><span>ЗЕМЛЯ · ЖИДКАЯ ВОДА</span><i>✦</i><span>МАРС · ДРЕВНИЕ РУСЛА</span><i>✦</i></div>
+    </section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ОСНОВЫ</p>
+        <h2>Что объединяет<br><em>эти планеты?</em></h2>
+        <p>Планеты земной группы — четыре внутренние планеты Солнечной системы. Их называют каменистыми, потому что у них есть твёрдая поверхность и значительная доля вещества приходится на горные породы и металлы.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><span class="feature-icon">◈</span><h3>Твёрдая поверхность</h3><p>На этих планетах есть кора, горы, равнины и ударные кратеры. В отличие от газовых гигантов, по их поверхности можно провести геологическую карту.</p></article>
+        <article class="feature-card reveal"><span class="feature-icon">◎</span><h3>Высокая плотность</h3><p>В составе много силикатных пород и металлов, прежде всего железа. Поэтому каменистые планеты гораздо плотнее газовых гигантов.</p></article>
+        <article class="feature-card reveal"><span class="feature-icon">◉</span><h3>Слоистое строение</h3><p>Внутри каждой есть металлическое ядро, каменная мантия и твёрдая кора. Их размеры и состояние вещества различаются.</p></article>
+        <article class="feature-card reveal"><span class="feature-icon">⌁</span><h3>Близость к Солнцу</h3><p>Меркурий, Венера, Земля и Марс расположены в первой части Солнечной системы. За орбитой Марса начинается пояс астероидов.</p></article>
+      </div>
+      <div class="classification-note reveal"><span class="note-symbol">i</span><p><strong>Важно:</strong> принадлежность к земной группе определяется прежде всего строением и составом, а не тем, похожа ли планета на Землю по климату. Например, Венера — каменистая планета, но условия на её поверхности крайне суровые.</p></div>
+    </section>
+
+    <section class="planets-section" id="planets">
+      <div class="section-shell">
+        <div class="section-heading section-heading-wide reveal">
+          <div><p class="eyebrow">02 / ПЛАНЕТАРНЫЕ ПРОФИЛИ</p><h2>Познакомься с<br><em>каждым миром</em></h2></div>
+          <p>Выбери планету на схеме или открой её карточку ниже. У каждой — своя история, поверхность и атмосфера.</p>
+        </div>
+        <div class="planet-tabs" role="tablist" aria-label="Выбор планеты">
+          <button class="planet-tab active" data-tab="mercury" role="tab" aria-selected="true">01 <span>Меркурий</span></button>
+          <button class="planet-tab" data-tab="venus" role="tab" aria-selected="false">02 <span>Венера</span></button>
+          <button class="planet-tab" data-tab="earth" role="tab" aria-selected="false">03 <span>Земля</span></button>
+          <button class="planet-tab" data-tab="mars" role="tab" aria-selected="false">04 <span>Марс</span></button>
+        </div>
+
+        <article class="planet-profile active" id="profile-mercury" data-profile="mercury">
+          <div class="planet-visual mercury-visual"><img src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011100/a011197/messenger_2sides_1920x1080.jpg" alt="Две стороны Меркурия на карте с усиленной цветопередачей, составленной по снимкам MESSENGER" loading="lazy"><span class="image-credit">NASA / MESSENGER · усиленные цвета</span><span class="visual-index">01</span></div>
+          <div class="planet-info"><p class="planet-tag">БЛИЖАЙШИЙ К СОЛНЦУ</p><h3>Меркурий</h3><p class="planet-intro">Маленький, быстрый и покрытый кратерами мир. Несмотря на близость к Солнцу, Меркурий не является самой горячей планетой.</p>
+            <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>57,9 млн км</strong></div><div><span>Диаметр</span><strong>4 879 км</strong></div><div><span>Год</span><strong>88 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>58,6 суток</strong></div></div>
+            <div class="planet-detail"><h4>Особенности поверхности</h4><p>Поверхность Меркурия напоминает лунную: она усеяна ударными кратерами и древними равнинами. У планеты почти нет атмосферы — вместо неё существует крайне разреженная экзосфера, которая не удерживает тепло. Поэтому температура может достигать примерно +430 °C днём и опускаться до −180 °C ночью. В некоторых постоянно затенённых полярных кратерах обнаружен водяной лёд.</p></div>
+            <div class="fact-chip"><span>✦</span> Один солнечный день на Меркурии длится около 176 земных суток.</div>
+          </div>
+        </article>
+
+        <article class="planet-profile" id="profile-venus" data-profile="venus">
+          <div class="planet-visual venus-visual"><img src="https://science.nasa.gov/wp-content/uploads/2023/05/pia00159-venus.jpg?w=1024" alt="Радарная карта рельефа Венеры, составленная по данным аппарата Magellan" loading="lazy"><span class="image-credit">NASA / Magellan · цвет условный</span><span class="visual-index">02</span></div>
+          <div class="planet-info"><p class="planet-tag">САМАЯ ГОРЯЧАЯ ПЛАНЕТА</p><h3>Венера</h3><p class="planet-intro">По размеру Венера близка к Земле, но её плотная атмосфера создаёт условия, совершенно не похожие на земные.</p>
+            <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>108,2 млн км</strong></div><div><span>Диаметр</span><strong>12 104 км</strong></div><div><span>Год</span><strong>224,7 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>243 земных суток</strong></div></div>
+            <div class="planet-detail"><h4>Особенности поверхности и атмосферы</h4><p>Венеру окружает плотная атмосфера, состоящая преимущественно из углекислого газа. Давление у поверхности примерно в 92 раза выше земного. Мощный парниковый эффект нагревает поверхность примерно до +465 °C — это самая высокая средняя температура среди планет Солнечной системы. Облака содержат капли серной кислоты. Венера вращается вокруг оси в обратном направлении относительно большинства планет.</p></div>
+            <div class="fact-chip"><span>✦</span> На Венере день (оборот вокруг оси) длиннее года.</div>
+          </div>
+        </article>
+
+        <article class="planet-profile" id="profile-earth" data-profile="earth">
+          <div class="planet-visual earth-visual"><img src="https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA18033.jpg" alt="Blue Marble — изображение Земли, составленное из снимков спутника Suomi NPP" loading="lazy"><span class="image-credit">NASA / Suomi NPP · Blue Marble</span><span class="visual-index">03</span></div>
+          <div class="planet-info"><p class="planet-tag">НАША ДОМАШНЯЯ ПЛАНЕТА</p><h3>Земля</h3><p class="planet-intro">Третья планета от Солнца — единственный известный науке мир, на котором существует жизнь.</p>
+            <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>149,6 млн км</strong></div><div><span>Диаметр</span><strong>12 756 км</strong></div><div><span>Год</span><strong>365,25 суток</strong></div><div><span>Вращение вокруг оси</span><strong>23 ч 56 мин</strong></div></div>
+            <div class="planet-detail"><h4>Почему Земля особенная?</h4><p>На поверхности Земли устойчиво существует жидкая вода, а атмосфера состоит примерно на 78 % из азота и на 21 % из кислорода. Магнитное поле и атмосфера помогают защищать поверхность от части космического излучения и мелких частиц. Внутреннее строение включает земную кору, мантию и ядро. У Земли один естественный спутник — Луна.</p></div>
+            <div class="fact-chip"><span>✦</span> Земля — самая плотная планета Солнечной системы.</div>
+          </div>
+        </article>
+
+        <article class="planet-profile" id="profile-mars" data-profile="mars">
+          <div class="planet-visual mars-visual"><img src="https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA00407.jpg" alt="Глобальная мозаика поверхности Марса по снимкам Viking Orbiter" loading="lazy"><span class="image-credit">NASA / Viking Orbiter</span><span class="visual-index">04</span></div>
+          <div class="planet-info"><p class="planet-tag">КРАСНАЯ ПЛАНЕТА</p><h3>Марс</h3><p class="planet-intro">Холодная пустыня с древними следами воды, гигантскими вулканами и двумя небольшими спутниками.</p>
+            <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>227,9 млн км</strong></div><div><span>Диаметр</span><strong>6 792 км</strong></div><div><span>Год</span><strong>687 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>24 ч 37 мин</strong></div></div>
+            <div class="planet-detail"><h4>Особенности поверхности и атмосферы</h4><p>Красноватый оттенок Марса связан с соединениями железа в пыли и грунте. Его атмосфера очень разреженная и состоит главным образом из углекислого газа. На планете находятся вулкан Олимп высотой около 22–26 км и огромная система каньонов Долина Маринера. Полярные шапки содержат водяной и углекислотный лёд. У Марса два небольших спутника — Фобос и Деймос. Многочисленные формы рельефа указывают, что в далёком прошлом на поверхности существовала жидкая вода.</p></div>
+            <div class="fact-chip"><span>✦</span> Марсианские сутки длиннее земных всего примерно на 37 минут.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="compare">
+      <div class="section-heading reveal"><p class="eyebrow">03 / СРАВНЕНИЕ</p><h2>Один класс —<br><em>четыре характера</em></h2><p>Числа помогают увидеть различия, которые не всегда заметны на фотографиях. Значения округлены и приведены для наглядного сравнения.</p></div>
+      <div class="comparison-wrap reveal">
+        <table class="comparison-table">
+          <thead><tr><th>Характеристика</th><th>Меркурий</th><th>Венера</th><th>Земля</th><th>Марс</th></tr></thead>
+          <tbody>
+            <tr><th>Порядок от Солнца</th><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+            <tr><th>Диаметр, км</th><td>4 879</td><td>12 104</td><td>12 756</td><td>6 792</td></tr>
+            <tr><th>Среднее расстояние, млн км</th><td>57,9</td><td>108,2</td><td>149,6</td><td>227,9</td></tr>
+            <tr><th>Орбитальный период</th><td>88 суток</td><td>224,7 суток</td><td>365,25 суток</td><td>687 суток</td></tr>
+            <tr><th>Число спутников</th><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+            <tr><th>Среднее ускорение свободного падения</th><td>3,7 м/с²</td><td>8,9 м/с²</td><td>9,8 м/с²</td><td>3,7 м/с²</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">Период вращения Венеры обратный (ретроградный). Параметры округлены; для точных научных расчётов используют более подробные эфемериды и справочники.</p>
+      </div>
+      <div class="weight-lab reveal">
+        <div class="lab-copy"><p class="eyebrow">ИНТЕРАКТИВНАЯ ЛАБОРАТОРИЯ</p><h3>Сколько бы ты <em>весил(а)</em> на другой планете?</h3><p>Введи массу в килограммах. Калькулятор покажет примерную силу тяжести, действующую на тело на поверхности каждой планеты. Масса при этом не меняется — меняется вес.</p><label for="massInput">Твоя масса: <strong id="massLabel">60 кг</strong></label><input id="massInput" type="range" min="20" max="120" value="60" step="1"><div class="range-scale"><span>20 кг</span><span>120 кг</span></div></div>
+        <div class="weight-results" id="weightResults">
+          <div class="weight-result"><span class="mini-planet mini-mercury"></span><div><b>Меркурий</b><small>3,7 м/с²</small></div><strong id="weight-mercury">22,6 кгс</strong></div>
+          <div class="weight-result"><span class="mini-planet mini-venus"></span><div><b>Венера</b><small>8,9 м/с²</small></div><strong id="weight-venus">54,5 кгс</strong></div>
+          <div class="weight-result"><span class="mini-planet mini-earth"></span><div><b>Земля</b><small>9,8 м/с²</small></div><strong id="weight-earth">60 кгс</strong></div>
+          <div class="weight-result"><span class="mini-planet mini-mars"></span><div><b>Марс</b><small>3,7 м/с²</small></div><strong id="weight-mars">22,7 кгс</strong></div>
+        </div>
+        <p class="lab-footnote">Это упрощённая модель. В быту часто говорят «вес в килограммах», но физически вес — сила, измеряемая в ньютонах. Здесь результат для удобства показан в условных килограммах-силы.</p>
+      </div>
+    </section>
+
+    <section class="structure-section" id="structure">
+      <div class="section-shell structure-layout">
+        <div class="section-heading reveal"><p class="eyebrow">04 / ВНУТРЕННЕЕ СТРОЕНИЕ</p><h2>Что скрывается<br><em>под поверхностью?</em></h2><p>Каменистые планеты имеют слоистое строение. Переключай слои модели, чтобы узнать, из чего состоит планета.</p>
+          <div class="layer-controls" role="tablist" aria-label="Слои планеты">
+            <button class="layer-button active" data-layer="crust" role="tab" aria-selected="true">01 · Кора</button>
+            <button class="layer-button" data-layer="mantle" role="tab" aria-selected="false">02 · Мантия</button>
+            <button class="layer-button" data-layer="core" role="tab" aria-selected="false">03 · Ядро</button>
+          </div>
+          <div class="layer-description" id="layerDescription"><h3>Кора</h3><p>Внешняя твёрдая оболочка планеты. Она образована горными породами и может иметь разную толщину и строение.</p></div>
+        </div>
+        <div class="cutaway-wrap reveal">
+          <div class="cutaway-planet" id="cutawayPlanet" data-active="crust"><div class="cut-core"></div><div class="cut-mantle"></div><div class="cut-crust"></div><div class="cut-highlight"></div></div>
+          <div class="cutaway-legend"><span><i class="legend-crust"></i> Кора</span><span><i class="legend-mantle"></i> Мантия</span><span><i class="legend-core"></i> Ядро</span></div>
+          <p class="not-to-scale">Упрощённая учебная модель, не в масштабе</p>
+        </div>
+      </div>
+      <div class="section-shell geology-strip reveal"><div><span class="strip-number">01</span><strong>Кора</strong><p>Твёрдая внешняя оболочка</p></div><div><span class="strip-number">02</span><strong>Мантия</strong><p>Силикатные породы, часть которых медленно течёт</p></div><div><span class="strip-number">03</span><strong>Ядро</strong><p>Плотная центральная область, часто богатая железом</p></div></div>
+    </section>
+
+    <section class="content-section section-shell" id="missions">
+      <div class="section-heading reveal"><p class="eyebrow">05 / ИССЛЕДОВАНИЯ</p><h2>Как мы узнаём<br><em>другие миры?</em></h2><p>Большую часть сведений о планетах принесли автоматические межпланетные станции, орбитальные аппараты, посадочные модули и марсоходы.</p></div>
+      <div class="mission-grid">
+        <article class="mission-card reveal"><span class="mission-year">1970-е — 2010-е</span><h3>Меркурий</h3><p>Аппараты Mariner 10 и MESSENGER изучали кратеры, поверхность, магнитное поле и тонкую экзосферу планеты. Миссия BepiColombo, созданная ESA и JAXA, направляется к Меркурию для дальнейших исследований.</p></article>
+        <article class="mission-card reveal"><span class="mission-year">1990–1994</span><h3>Венера</h3><p>Орбитальный аппарат Magellan использовал радиолокацию, чтобы увидеть поверхность сквозь плотные облака и составить подробную карту рельефа.</p></article>
+        <article class="mission-card reveal"><span class="mission-year">Постоянные наблюдения</span><h3>Земля</h3><p>Спутники наблюдают за облаками, океанами, ледниками, лесами и атмосферой. Космические данные помогают изучать природные процессы и изменения климата.</p></article>
+        <article class="mission-card reveal"><span class="mission-year">С 1970-х годов</span><h3>Марс</h3><p>Орбитальные станции, посадочные аппараты и марсоходы исследуют геологию, климат и историю воды. Роверы передают изображения и анализируют образцы грунта прямо на поверхности.</p></article>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="section-shell quiz-layout">
+        <div class="quiz-intro reveal"><p class="eyebrow">06 / ПРОВЕРКА ЗНАНИЙ</p><h2>Готов(а) к<br><em>контрольному?</em></h2><p>Ответь на 8 вопросов и узнай, насколько хорошо ты ориентируешься в мире каменистых планет. После каждого ответа появится пояснение.</p><div class="quiz-orbit-art"><span class="quiz-orbit-ring"></span><span class="quiz-orbit-sun"></span><span class="quiz-orbit-dot"></span></div></div>
+        <div class="quiz-card reveal" id="quizCard">
+          <div class="quiz-topline"><span id="questionCounter">ВОПРОС 01 / 08</span><span id="scoreLive">СЧЁТ: 0</span></div>
+          <div class="quiz-progress"><span id="quizProgress"></span></div>
+          <h3 id="questionText">Какая планета находится ближе всего к Солнцу?</h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+          <div class="quiz-controls"><button class="button button-primary" id="nextQuestion" disabled>Следующий вопрос →</button></div>
+        </div>
+        <div class="quiz-result" id="quizResult" hidden>
+          <div class="result-orbit">✦</div><p class="eyebrow">РЕЗУЛЬТАТ ИССЛЕДОВАНИЯ</p><h3 id="resultTitle">Отличная работа!</h3><div class="result-score"><strong id="resultScore">8/8</strong><span>правильных ответов</span></div><p id="resultText">Ты хорошо знаешь планеты земной группы.</p><button class="button button-primary" id="restartQuiz">Пройти ещё раз ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell">
+      <div class="closing-card reveal"><span class="closing-star">✦</span><p class="eyebrow">ГЛАВНЫЙ ВЫВОД</p><h2>Четыре каменистых мира —<br><em>четыре разные истории.</em></h2><p>Меркурий показывает, как выглядит почти лишённый атмосферы мир. Венера — насколько мощным может быть парниковый эффект. Земля демонстрирует редкое сочетание условий, подходящих для жизни. Марс хранит свидетельства более влажного прошлого. Сравнивая их, мы лучше понимаем не только другие планеты, но и нашу собственную.</p><a class="text-link" href="#top">Вернуться к началу ↑</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-main"><div><a class="brand" href="#top"><span class="brand-mark">✦</span><span>КОСМОС / <b>АТЛАС</b></span></a><p>Учебный проект по астрономии<br>11 класс · Планеты земной группы</p></div><div class="footer-links"><strong>ИСТОЧНИКИ</strong><a href="https://checktests.by/p13/" target="_blank" rel="noopener">§ 13. Планеты земной группы — CheckTests</a><a href="https://100urokov.ru/predmety/planety-zemnoj-gruppy" target="_blank" rel="noopener">Урок «Планеты земной группы»</a><a href="https://science.nasa.gov/solar-system/planets/" target="_blank" rel="noopener">NASA — About the Planets</a><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener">NASA — Planetary Fact Sheet</a><a href="https://kids.esa.int/the_solar_system_and_its_planets/" target="_blank" rel="noopener">ESA — The Solar System and its Planets</a></div></div>
+    <div class="section-shell footer-bottom"><span>Фотографии планет: NASA / JPL / Wikimedia Commons</span><span>Схемы и анимации служат учебной иллюстрацией</span><a href="#top">↑ Наверх</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
