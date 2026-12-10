@@ -52,10 +52,10 @@
         <div class="orbit orbit-2" aria-hidden="true"></div>
         <div class="orbit orbit-3" aria-hidden="true"></div>
         <div class="orbit orbit-4" aria-hidden="true"></div>
-        <button class="orbit-planet mercury-dot" data-select="mercury" aria-label="Выбрать Меркурий" title="Меркурий"></button>
-        <button class="orbit-planet venus-dot" data-select="venus" aria-label="Выбрать Венеру" title="Венера"></button>
-        <button class="orbit-planet earth-dot" data-select="earth" aria-label="Выбрать Землю" title="Земля"></button>
-        <button class="orbit-planet mars-dot" data-select="mars" aria-label="Выбрать Марс" title="Марс"></button>
+        <div class="planet-track track-mercury"><button class="orbit-planet mercury-dot" data-select="mercury" aria-label="Выбрать Меркурий" title="Меркурий"><img src="assets/mercury.png" alt=""></button></div>
+        <div class="planet-track track-venus"><button class="orbit-planet venus-dot" data-select="venus" aria-label="Выбрать Венеру" title="Венера"><img src="assets/venus.png" alt=""></button></div>
+        <div class="planet-track track-earth"><button class="orbit-planet earth-dot" data-select="earth" aria-label="Выбрать Землю" title="Земля"><img src="assets/earth.png" alt=""></button></div>
+        <div class="planet-track track-mars"><button class="orbit-planet mars-dot" data-select="mars" aria-label="Выбрать Марс" title="Марс"><img src="assets/mars.png" alt=""></button></div>
         <div class="stage-caption">Нажми на планету, чтобы перейти к её описанию</div>
         <div class="stage-selected" id="stageSelected"><span class="selected-kicker">ВЫБРАННЫЙ ОБЪЕКТ</span><strong id="selectedName">Меркурий</strong><span id="selectedFact">Ближе всех к Солнцу · самый маленький</span></div>
         <div class="not-to-scale">Схема условная · расстояния и размеры не в масштабе</div>
@@ -95,7 +95,7 @@
         </div>
 
         <article class="planet-profile active" id="profile-mercury" data-profile="mercury">
-          <div class="planet-visual mercury-visual"><img src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011100/a011197/messenger_2sides_1920x1080.jpg" alt="Две стороны Меркурия на карте с усиленной цветопередачей, составленной по снимкам MESSENGER" loading="lazy"><span class="image-credit">NASA / MESSENGER · усиленные цвета</span><span class="visual-index">01</span></div>
+          <div class="planet-visual mercury-visual"><img src="assets/mercury.png" alt="Две стороны Меркурия на карте с усиленной цветопередачей, составленной по снимкам MESSENGER" loading="lazy"><span class="image-credit">NASA / MESSENGER · усиленные цвета</span><span class="visual-index">01</span></div>
           <div class="planet-info"><p class="planet-tag">БЛИЖАЙШИЙ К СОЛНЦУ</p><h3>Меркурий</h3><p class="planet-intro">Маленький, быстрый и покрытый кратерами мир. Несмотря на близость к Солнцу, Меркурий не является самой горячей планетой.</p>
             <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>57,9 млн км</strong></div><div><span>Диаметр</span><strong>4 879 км</strong></div><div><span>Год</span><strong>88 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>58,6 суток</strong></div></div>
             <div class="planet-detail"><h4>Особенности поверхности</h4><p>Поверхность Меркурия напоминает лунную: она усеяна ударными кратерами и древними равнинами. У планеты почти нет атмосферы — вместо неё существует крайне разреженная экзосфера, которая не удерживает тепло. Поэтому температура может достигать примерно +430 °C днём и опускаться до −180 °C ночью. В некоторых постоянно затенённых полярных кратерах обнаружен водяной лёд.</p></div>
@@ -104,7 +104,7 @@
         </article>
 
         <article class="planet-profile" id="profile-venus" data-profile="venus">
-          <div class="planet-visual venus-visual"><img src="https://science.nasa.gov/wp-content/uploads/2023/05/pia00159-venus.jpg?w=1024" alt="Радарная карта рельефа Венеры, составленная по данным аппарата Magellan" loading="lazy"><span class="image-credit">NASA / Magellan · цвет условный</span><span class="visual-index">02</span></div>
+          <div class="planet-visual venus-visual"><img src="assets/venus.png" alt="Радарная карта рельефа Венеры, составленная по данным аппарата Magellan" loading="lazy"><span class="image-credit">NASA / Magellan · цвет условный</span><span class="visual-index">02</span></div>
           <div class="planet-info"><p class="planet-tag">САМАЯ ГОРЯЧАЯ ПЛАНЕТА</p><h3>Венера</h3><p class="planet-intro">По размеру Венера близка к Земле, но её плотная атмосфера создаёт условия, совершенно не похожие на земные.</p>
             <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>108,2 млн км</strong></div><div><span>Диаметр</span><strong>12 104 км</strong></div><div><span>Год</span><strong>224,7 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>243 земных суток</strong></div></div>
             <div class="planet-detail"><h4>Особенности поверхности и атмосферы</h4><p>Венеру окружает плотная атмосфера, состоящая преимущественно из углекислого газа. Давление у поверхности примерно в 92 раза выше земного. Мощный парниковый эффект нагревает поверхность примерно до +465 °C — это самая высокая средняя температура среди планет Солнечной системы. Облака содержат капли серной кислоты. Венера вращается вокруг оси в обратном направлении относительно большинства планет.</p></div>
@@ -113,7 +113,7 @@
         </article>
 
         <article class="planet-profile" id="profile-earth" data-profile="earth">
-          <div class="planet-visual earth-visual"><img src="https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA18033.jpg" alt="Blue Marble — изображение Земли, составленное из снимков спутника Suomi NPP" loading="lazy"><span class="image-credit">NASA / Suomi NPP · Blue Marble</span><span class="visual-index">03</span></div>
+          <div class="planet-visual earth-visual"><img src="assets/earth.png" alt="Blue Marble — изображение Земли, составленное из снимков спутника Suomi NPP" loading="lazy"><span class="image-credit">NASA / Suomi NPP · Blue Marble</span><span class="visual-index">03</span></div>
           <div class="planet-info"><p class="planet-tag">НАША ДОМАШНЯЯ ПЛАНЕТА</p><h3>Земля</h3><p class="planet-intro">Третья планета от Солнца — единственный известный науке мир, на котором существует жизнь.</p>
             <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>149,6 млн км</strong></div><div><span>Диаметр</span><strong>12 756 км</strong></div><div><span>Год</span><strong>365,25 суток</strong></div><div><span>Вращение вокруг оси</span><strong>23 ч 56 мин</strong></div></div>
             <div class="planet-detail"><h4>Почему Земля особенная?</h4><p>На поверхности Земли устойчиво существует жидкая вода, а атмосфера состоит примерно на 78 % из азота и на 21 % из кислорода. Магнитное поле и атмосфера помогают защищать поверхность от части космического излучения и мелких частиц. Внутреннее строение включает земную кору, мантию и ядро. У Земли один естественный спутник — Луна.</p></div>
@@ -122,7 +122,7 @@
         </article>
 
         <article class="planet-profile" id="profile-mars" data-profile="mars">
-          <div class="planet-visual mars-visual"><img src="https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA00407.jpg" alt="Глобальная мозаика поверхности Марса по снимкам Viking Orbiter" loading="lazy"><span class="image-credit">NASA / Viking Orbiter</span><span class="visual-index">04</span></div>
+          <div class="planet-visual mars-visual"><img src="assets/mars.png" alt="Глобальная мозаика поверхности Марса по снимкам Viking Orbiter" loading="lazy"><span class="image-credit">NASA / Viking Orbiter</span><span class="visual-index">04</span></div>
           <div class="planet-info"><p class="planet-tag">КРАСНАЯ ПЛАНЕТА</p><h3>Марс</h3><p class="planet-intro">Холодная пустыня с древними следами воды, гигантскими вулканами и двумя небольшими спутниками.</p>
             <div class="stat-grid"><div><span>Среднее расстояние от Солнца</span><strong>227,9 млн км</strong></div><div><span>Диаметр</span><strong>6 792 км</strong></div><div><span>Год</span><strong>687 земных суток</strong></div><div><span>Вращение вокруг оси</span><strong>24 ч 37 мин</strong></div></div>
             <div class="planet-detail"><h4>Особенности поверхности и атмосферы</h4><p>Красноватый оттенок Марса связан с соединениями железа в пыли и грунте. Его атмосфера очень разреженная и состоит главным образом из углекислого газа. На планете находятся вулкан Олимп высотой около 22–26 км и огромная система каньонов Долина Маринера. Полярные шапки содержат водяной и углекислотный лёд. У Марса два небольших спутника — Фобос и Деймос. Многочисленные формы рельефа указывают, что в далёком прошлом на поверхности существовала жидкая вода.</p></div>
