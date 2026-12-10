@@ -211,10 +211,17 @@ body { overflow-x: clip; }
 @keyframes planetOrbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
 @keyframes planetSurface{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.planet-track{animation:none!important}}
+/* Mobile: keep each moving planet exactly on its visible orbit ring. */
 @media(max-width:600px){
- .track-mars{width:350px;height:350px}
- .track-earth{width:260px;height:260px}
- .track-venus{width:185px;height:185px}
- .track-mercury{width:112px;height:112px}
+ .track-mars{width:315px;height:315px}
+ .track-earth{width:235px;height:235px}
+ .track-venus{width:165px;height:165px}
+ .track-mercury{width:105px;height:105px}
  .orbit-planet{left:-20px!important;width:40px!important;height:40px!important}
+}
+@media(max-width:420px){
+ .track-mars{width:285px;height:285px}
+ .track-earth{width:235px;height:235px}
+ .track-venus{width:165px;height:165px}
+ .track-mercury{width:105px;height:105px}
 }
