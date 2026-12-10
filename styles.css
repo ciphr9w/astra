@@ -204,22 +204,13 @@ body { overflow-x: clip; }
   transform:translateY(-50%)!important;pointer-events:auto!important;
   cursor:pointer;touch-action:manipulation;
 }
-.orbit-planet::before{display:none!important}
-.orbit-planet img{
-  width:100%;height:100%;object-fit:contain;display:block;
-  mix-blend-mode:screen;border-radius:50%;
-  animation:planetSurface 24s linear infinite;
-  filter:drop-shadow(0 0 7px rgba(255,255,255,.25));
-}
-.mercury-dot img{width:29px;height:29px}
-.venus-dot img{width:37px;height:37px}
-.earth-dot img{width:40px;height:40px}
-.mars-dot img{width:35px;height:35px}
-.orbit-planet:hover,.orbit-planet:focus-visible{transform:translateY(-50%) scale(1.22)!important}
-.orbit-planet:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.orbit-planet::before{display:block!important}
+/* The home-page planets are lightweight glowing dots, not image files. */
+.orbit-planet img{display:none!important}
+.orbit-planet::before{display:block!important}
 @keyframes planetOrbit{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
 @keyframes planetSurface{from{transform:rotate(0)}to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.planet-track,.orbit-planet img{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.planet-track{animation:none!important}}
 @media(max-width:600px){
  .track-mars{width:350px;height:350px}
  .track-earth{width:260px;height:260px}
